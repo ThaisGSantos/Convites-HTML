@@ -120,7 +120,7 @@ input::placeholder,textarea::placeholder{color:#c9a9d8;opacity:.6}
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;scriptUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://script.google.com/macros/s/AKfycbxa_cdypr9Mp9bmTigyf8z5nzIgDlRcBtfIYSZw8FrMAyoODr0oOKuwer-aus4wZritRg/exec&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Integração&quot;},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5511996621605&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Integração&quot;},&quot;prazo&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Por favor, confirme até 17 de fevereiro de 2027&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;scriptUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://script.google.com/macros/s/AKfycbxa_cdypr9Mp9bmTigyf8z5nzIgDlRcBtfIYSZw8FrMAyoODr0oOKuwer-aus4wZritRg/exec&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Integração&quot;},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5511996621605&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Integração&quot;},&quot;prazo&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Por favor, confirme sua presença.&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
 class Component extends DCLogic {
   state = { status: 'form', vai: true, erro: '', whatsLink: '#', nome: '' };
 
@@ -290,7 +290,7 @@ class Component extends DCLogic {
       erro: s.erro,
       whatsLink: s.whatsLink,
       botaoTexto: s.status === 'sending' ? 'Verificando...' : 'Enviar confirmação',
-      prazoTexto: this.props.prazo ?? 'Por favor, confirme até 17 de fevereiro de 2027',
+      prazoTexto: this.props.prazo ?? 'Por favor, confirme sua presença.',
       tituloFinal: s.status === 'bloqueado'
         ? 'Você já respondeu'
         : (s.vai ? 'Presença confirmada!' : 'Obrigada por avisar'),
